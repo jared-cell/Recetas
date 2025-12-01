@@ -1,0 +1,131 @@
+/* 🌍 Estilos globales unificados — versión 2025 moderna y expandida */
+
+/* 🎨 Paleta principal */
+:root {
+  --color-principal: #0077ff;
+  --color-secundario: #00b7ff;
+  --color-fondo: #f7faff;
+  --color-texto: #1a1a1a;
+  --color-footer: #0a0f1c;
+  --color-blanco: #ffffff;
+  --sombra: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --radio: 12px;
+  --transicion: 0.3s ease;
+}
+hast ahorita sale todo desordenado y nose se aplico los estilos que queria y te pedi ,te pido de ambos archivos(Global.css y index.css) que apliques lo que te dije,nada de colores fuertes niazul,colores calidos y frios okey 
+
+/* ✨ Reset + fuente moderna */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: "Poppins", system-ui, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* 📱 Enlaces */
+a {
+  text-decoration: none;
+  color: var(--color-principal);
+  transition: color var(--transicion);
+}
+
+a:hover {
+  color: var(--color-secundario);
+}
+
+/* 🔘 Botones globales */
+button {
+  cursor: pointer;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: var(--radio);
+  background: linear-gradient(135deg, var(--color-principal), var(--color-secundario));
+  color: var(--color-blanco);
+  font-weight: 600;
+  font-size: 1rem;
+  transition: transform var(--transicion), opacity var(--transicion);
+}
+
+button:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+/* 🧾 Formularios globales */
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: 1rem;
+  border: 1.5px solid #cfd8e3;
+  border-radius: var(--radio);
+  padding: 0.8rem;
+  width: 100%;
+  transition: border var(--transicion), box-shadow var(--transicion);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--color-principal);
+  box-shadow: 0 0 0 3px rgba(0, 119, 255, 0.15);
+}
+
+/* 🧱 Contenedor base (para centrar bien) */
+#root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 🦶 Footer universal */
+footer {
+  margin-top: auto;
+  background-color: var(--color-footer);
+  color: var(--color-blanco);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+/* 🌙 Dark mode automático */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-fondo: #10141f;
+    --color-texto: #f1f1f1;
+    --color-footer: #0d111a;
+  }
+
+  body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+  }
+
+  button {
+    box-shadow: 0 4px 15px rgba(0, 119, 255, 0.3);
+  }
+}
+
+/* 🔁 Responsivo base */
+@media (max-width: 768px) {
+  button {
+    padding: 0.6rem 1rem;
+    font-size: 0.95rem;
+  }
+}

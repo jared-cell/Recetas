@@ -1,0 +1,147 @@
+/* 🍃 RECETAS PAGE — Elegante y minimalista verde cálido */
+.recetas-page-container {
+  padding-bottom: 2rem;
+  background: linear-gradient(160deg, #f0fff4, #e6f9e9);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header transparente elegante */
+.recetas-page-container .header {
+  background: rgba(34, 139, 34, 0.85); /* verde cálido translúcido */
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 1rem 2rem;
+  border-radius: 0 0 16px 16px;
+  backdrop-filter: blur(10px);
+}
+
+.recetas-page-container .header h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.recetas-page-container .header nav button {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.recetas-page-container .header nav button:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(1.05);
+}
+
+/* Hero elegante y limpio */
+.recetas-page-container .hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: #2a2a2a;
+}
+
+.recetas-page-container .hero h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2e7d32; /* verde cálido */
+  margin-bottom: 0.5rem;
+}
+
+.recetas-page-container .hero p {
+  font-size: 1.2rem;
+  color: rgba(46, 125, 50, 0.8);
+}
+
+/* Grid de recetas */
+.recetas-page-grid-section {
+  padding: 2rem 1.5rem;
+}
+
+.recetas-page-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+/* Card de receta */
+.recetas-page-card {
+  background: rgba(255, 255, 255, 0.85); /* translúcido */
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, backdrop-filter 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.recetas-page-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.recetas-page-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 1rem;
+}
+
+.recetas-page-card h3 {
+  font-size: 1.4rem;
+  color: #2e7d32; /* verde cálido */
+  margin-bottom: 0.5rem;
+}
+
+.recetas-page-card p {
+  font-size: 1rem;
+  color: #4a4a4a;
+  margin-bottom: 1rem;
+}
+
+/* Botón elegante */
+.recetas-page-card button {
+  background: linear-gradient(135deg, #66bb6a, #43a047);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.7rem 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.recetas-page-card button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+  background: linear-gradient(135deg, #81c784, #4caf50);
+}
+
+/* Footer */
+.recetas-page-container footer {
+  margin-top: auto;
+  background: rgba(46, 125, 50, 0.85);
+  color: #fff;
+  padding: 1rem;
+  border-radius: 16px 16px 0 0;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .recetas-page-card img {
+    height: 150px;
+  }
+  
+  .hero h2 {
+    font-size: 2rem;
+  }
+  
+  .hero p {
+    font-size: 1rem;
+  }
+}
