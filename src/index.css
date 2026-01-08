@@ -1,0 +1,75 @@
+/* 🌍 Estilos globales – versión limpia y neutra */
+
+/* 🎨 Paleta suave (cálidos + fríos, nada fuerte) */
+:root {
+  --color-principal: #6b7280;   /* gris frío */
+  --color-secundario: #a16207;  /* ámbar suave */
+  --color-fondo: #f9fafb;
+  --color-texto: #1f2937;
+  --color-footer: #111827;
+  --color-blanco: #ffffff;
+  --sombra: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --radio: 10px;
+  --transicion: 0.25s ease;
+}
+
+/* ✨ Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: "Poppins", system-ui, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+}
+
+/* 🔗 Enlaces */
+a {
+  text-decoration: none;
+  color: var(--color-texto);
+}
+
+/* 🔘 Botones (neutros) */
+button {
+  cursor: pointer;
+  border: none;
+  padding: 0.6rem 1.1rem;
+  border-radius: var(--radio);
+  background-color: #e5e7eb;
+  color: #111827;
+  font-weight: 500;
+  transition: background-color var(--transicion);
+}
+
+button:hover {
+  background-color: #d1d5db;
+}
+
+/* 🧾 Inputs */
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: 0.95rem;
+  border: 1px solid #d1d5db;
+  border-radius: var(--radio);
+  padding: 0.7rem;
+  width: 100%;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #9ca3af;
+}

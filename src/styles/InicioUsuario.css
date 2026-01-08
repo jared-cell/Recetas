@@ -1,0 +1,121 @@
+/* Container */
+.inicio-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Work Sans', sans-serif;
+  background-color: #f6f8f6;
+  color: #102216;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background-color: #f8fcf9;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem 1rem;
+}
+
+.sidebar .logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.sidebar nav a {
+  display: block;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 0.5rem;
+  text-decoration: none;
+  color: #102216;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background-color: #13ec5b33; /* verde claro */
+}
+
+.logout {
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  border: none;
+  color: #102216;
+  cursor: pointer;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content header h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+/* Grid de recetas */
+.recetas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.receta-card {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.receta-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.receta-imagen {
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 aspect ratio */
+  background-position: center;
+  background-size: cover;
+}
+
+.receta-info {
+  padding: 1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.nombre {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.tipo {
+  font-size: 0.875rem;
+  color: #4c9a66;
+  margin-bottom: 0.5rem;
+}
+
+.ver-receta {
+  margin-top: auto;
+  background-color: #13ec5b;
+  color: #102216;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+    font-weight: 600;
+     }
